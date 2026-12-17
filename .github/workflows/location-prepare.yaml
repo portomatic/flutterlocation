@@ -72,7 +72,7 @@ jobs:
 
   prepare-ios:
     name: iOS
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     steps:
       - name: Clone repository
@@ -95,7 +95,7 @@ jobs:
 
   prepare-macos:
     name: macOS
-    runs-on: macos-latest
+    runs-on: macarm-macos-26-parity
 
     steps:
       - name: Clone repository
